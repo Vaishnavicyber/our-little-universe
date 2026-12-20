@@ -233,7 +233,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "https://our-little-universe-e7u8.onrender.com",
+        "https://our-little-universe-e7u8.onrender.com/api/feedback",
         {
           method: "POST",
           headers: {
